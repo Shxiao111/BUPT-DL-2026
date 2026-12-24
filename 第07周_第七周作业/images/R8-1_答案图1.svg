@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="890" height="314" viewBox="0 0 890 314" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="16">
+<rect width="890" height="314" fill="white"/>
+<path d="M190 30V274" stroke="black" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="190" y="24" text-anchor="middle" font-size="14">↓1</text>
+<path d="M314 30V274" stroke="black" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="314" y="24" text-anchor="middle" font-size="14">↓2</text>
+<path d="M438 30V274" stroke="black" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="438" y="24" text-anchor="middle" font-size="14">↓3</text>
+<path d="M562 30V274" stroke="black" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="562" y="24" text-anchor="middle" font-size="14">↓4</text>
+<path d="M686 30V274" stroke="black" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="686" y="24" text-anchor="middle" font-size="14">↓5</text>
+<path d="M810 30V274" stroke="black" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="810" y="24" text-anchor="middle" font-size="14">↓6</text>
+<path d="M70 74H128V40H190V74H252V40H314V74H376V40H438V74H500V40H562V74H624V40H686V74H748V40H810V74H870" fill="none" stroke="black" stroke-width="2"/>
+<text x="56" y="64" text-anchor="end">CP</text>
+<path d="M70 136H146V102H467V136H624V102H664V136H870" fill="none" stroke="black" stroke-width="2"/>
+<text x="56" y="126" text-anchor="end">J</text>
+<path d="M70 198H222V164H401V198H467V164H512V198H580V164H724V198H761V164H800V198H870" fill="none" stroke="black" stroke-width="2"/>
+<text x="56" y="188" text-anchor="end">K</text>
+<path d="M70 260H195V226H319V260H443V226H691V260H870" fill="none" stroke="black" stroke-width="2"/>
+<text x="56" y="250" text-anchor="end">Q</text>
+<text x="56" y="296" text-anchor="end" font-size="14">JK</text>
+<text x="190" y="296" text-anchor="middle" font-size="14">10</text>
+<text x="314" y="296" text-anchor="middle" font-size="14">11</text>
+<text x="438" y="296" text-anchor="middle" font-size="14">10</text>
+<text x="562" y="296" text-anchor="middle" font-size="14">00</text>
+<text x="686" y="296" text-anchor="middle" font-size="14">01</text>
+<text x="810" y="296" text-anchor="middle" font-size="14">00</text>
+</svg>
